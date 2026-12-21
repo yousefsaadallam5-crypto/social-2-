@@ -1,0 +1,1 @@
+export * from "../../module/user/user.model";
